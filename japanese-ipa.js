@@ -52,10 +52,10 @@
   }
 
   function nasalFor(next) {
+    if (/^(?:tɕ|dʑ|ɕ)/u.test(next)) return "ɲ";
     if (/^[mbp]/u.test(next)) return "m";
     if (/^[kg]/u.test(next)) return "ŋ";
     if (/^[tdnɾ]/u.test(next)) return "n";
-    if (/^(?:tɕ|dʑ|ɕ)/u.test(next)) return "ɲ";
     return "ɴ";
   }
 
@@ -77,14 +77,14 @@
       if (char === "ー") { units.push({ raw: char, long: true }); index += 1; continue; }
       if (char === "ん") { units.push({ raw: char, nasal: true }); index += 1; continue; }
       if (MORA[char]) { units.push({ raw: char, ipa: MORA[char] }); index += 1; continue; }
-      units.push({ raw: char, ipa: /[\p{L}\p{N}]/u.test(char) ? char : "" }); index += 1;
+      units.push({ raw: char, ipa: /[\p{L}\p{N}]/u.test(char) ? char : char === " " ? " " : "" }); index += 1;
     }
 
     return units.map((unit, index) => {
       if (unit.nasal) return nasalFor(nextPhonetic(units, index));
       if (unit.geminate) return geminate(nextPhonetic(units, index));
       if (unit.long) return "ː";
-      return unit.ipa || unit.raw;
+      return unit.ipa !== undefined ? unit.ipa : unit.raw;
     }).join("").replace(/\s+/g, " ").trim();
   }
 
