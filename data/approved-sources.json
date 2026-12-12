@@ -1,1255 +1,2479 @@
 {
-  "version": 1,
-  "policy": "Ground News is discovery-only; displayed headlines come from direct approved publisher feeds.",
-  "countries": {
-    "IN": {
-      "name": "India",
-      "language": "hi",
-      "publishers": [
-        {
-          "name": "Dainik Bhaskar",
-          "domain": "bhaskar.com",
-          "feed": "https://www.bhaskar.com/rss-v1--category-1061.xml",
-          "discoveredFrom": "https://ground.news/interest/india",
-          "feedDirectory": "https://www.bhaskar.com/rss",
-          "status": "approved"
-        }
-      ]
-    },
-    "ID": {
-      "name": "Indonesia",
-      "language": "id",
-      "publishers": [
-        {
-          "name": "CNBC Indonesia",
-          "domain": "cnbcindonesia.com",
-          "feed": "https://www.cnbcindonesia.com/rss",
-          "discoveredFrom": "https://ground.news/interest/indonesia",
-          "status": "approved"
-        }
-      ]
-    },
-    "MX": {
-      "name": "Mexico",
-      "language": "es",
-      "publishers": [
-        {
-          "name": "Excélsior",
-          "domain": "excelsior.com.mx",
-          "feed": "https://www.excelsior.com.mx/rss",
-          "feedDirectory": "https://www.excelsior.com.mx/rss",
-          "status": "approved"
-        }
-      ]
-    },
-    "BR": {
-      "name": "Brazil",
-      "language": "pt",
-      "publishers": [
-        {
-          "name": "G1",
-          "domain": "g1.globo.com",
-          "feed": "https://g1.globo.com/rss/g1/",
-          "feedDirectory": "https://g1.globo.com/rss/",
-          "status": "approved"
-        }
-      ]
-    },
-    "JP": {
-      "name": "Japan",
-      "language": "ja",
-      "publishers": [
-        {
-          "name": "Asahi Shimbun",
-          "domain": "asahi.com",
-          "feed": "https://www.asahi.com/rss/asahi/newsheadlines.rdf",
-          "feedDirectory": "https://www.asahi.com/rss/",
-          "status": "approved"
-        }
-      ]
-    },
-    "CN": {
-      "name": "China",
-      "language": "zh",
-      "publishers": [
-        {
-          "name": "China News Service",
-          "domain": "chinanews.com.cn",
-          "feed": "https://www.chinanews.com.cn/rss/scroll-news.xml",
-          "feedDirectory": "https://www.chinanews.com.cn/rss/",
-          "status": "approved"
-        }
-      ]
-    },
-    "TR": {
-      "name": "Turkiye",
-      "language": "tr",
-      "publishers": [
-        {
-          "name": "TRT Haber",
-          "domain": "trthaber.com",
-          "feed": "https://www.trthaber.com/sondakika.rss",
-          "feedDirectory": "https://www.trthaber.com/rss/",
-          "status": "approved"
-        }
-      ]
-    },
-    "US": {
-      "name": "United States",
-      "language": "en",
-      "publishers": [
-        {
-          "name": "NPR",
-          "domain": "npr.org",
-          "feed": "https://feeds.npr.org/1001/rss.xml",
-          "feedDirectory": "https://www.npr.org/rss/",
-          "status": "approved"
-        }
-      ]
-    },
-    "BD": {
-      "name": "Bangladesh",
-      "language": "bn",
-      "publishers": [
-        {
-          "name": "BBC News বাংলা",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/bengali/rss.xml",
-          "feedDirectory": "https://www.bbc.com/bengali",
-          "status": "approved"
-        }
-      ]
-    },
-    "RU": {
-      "name": "Russian Federation",
-      "language": "ru",
-      "publishers": [
-        {
-          "name": "BBC Russian",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/russian/rss.xml",
-          "feedDirectory": "https://www.bbc.com/russian",
-          "status": "approved"
-        }
-      ]
-    },
-    "VN": {
-      "name": "Viet Nam",
-      "language": "vi",
-      "publishers": [
-        {
-          "name": "VnExpress",
-          "domain": "vnexpress.net",
-          "feed": "https://vnexpress.net/rss/tin-moi-nhat.rss",
-          "feedDirectory": "https://vnexpress.net/rss",
-          "status": "approved"
-        }
-      ]
-    },
-    "KR": {
-      "name": "Korea, Rep.",
-      "language": "ko",
-      "publishers": [
-        {
-          "name": "Yonhap News Agency",
-          "domain": "yna.co.kr",
-          "feed": "https://www.yna.co.kr/rss/news.xml",
-          "feedDirectory": "https://www.yna.co.kr/news",
-          "status": "approved"
-        }
-      ]
-    },
-    "IT": {
-      "name": "Italy",
-      "language": "it",
-      "publishers": [
-        {
-          "name": "ANSA",
-          "domain": "ansa.it",
-          "feed": "https://www.ansa.it/sito/ansait_rss.xml",
-          "feedDirectory": "https://www.ansa.it/",
-          "status": "approved"
-        }
-      ]
-    },
-    "MM": {
-      "name": "Myanmar",
-      "language": "my",
-      "publishers": [
-        {
-          "name": "BBC Burmese",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/burmese/rss.xml",
-          "feedDirectory": "https://www.bbc.com/burmese",
-          "status": "approved"
-        }
-      ]
-    },
-    "UA": {
-      "name": "Ukraine",
-      "language": "uk",
-      "publishers": [
-        {
-          "name": "Ukrainska Pravda",
-          "domain": "pravda.com.ua",
-          "feed": "https://www.pravda.com.ua/rss/",
-          "feedDirectory": "https://www.pravda.com.ua/",
-          "status": "approved"
-        }
-      ]
-    },
-    "PL": {
-      "name": "Poland",
-      "language": "pl",
-      "publishers": [
-        {
-          "name": "RMF24",
-          "domain": "rmf24.pl",
-          "feed": "https://www.rmf24.pl/feed",
-          "feedDirectory": "https://www.rmf24.pl/",
-          "status": "approved"
-        }
-      ]
-    },
-    "NL": {
-      "name": "Netherlands",
-      "language": "nl",
-      "publishers": [
-        {
-          "name": "NOS",
-          "domain": "nos.nl",
-          "feed": "https://feeds.nos.nl/nosnieuwsalgemeen",
-          "feedDirectory": "https://nos.nl/nieuws",
-          "status": "approved"
-        }
-      ]
-    },
-    "NG": {
-      "name": "Nigeria",
-      "language": "en",
-      "publishers": [
-        {
-          "name": "Channels Television",
-          "domain": "channelstv.com",
-          "feed": "https://www.channelstv.com/feed/",
-          "feedDirectory": "https://www.channelstv.com/feed/",
-          "status": "approved"
-        }
-      ]
-    },
-    "EG": {
-      "name": "Egypt, Arab Rep.",
-      "language": "ar",
-      "publishers": [
-        {
-          "name": "AlMasry AlYoum",
-          "domain": "almasryalyoum.com",
-          "feed": "https://www.almasryalyoum.com/rss/rssfeeds",
-          "feedDirectory": "https://www.almasryalyoum.com/rss/rssfeeds",
-          "status": "approved"
-        }
-      ]
-    },
-    "PH": {
-      "name": "Philippines",
-      "language": "en",
-      "publishers": [
-        {
-          "name": "Philippine Daily Inquirer",
-          "domain": "inquirer.net",
-          "feed": "https://newsinfo.inquirer.net/feed",
-          "feedDirectory": "https://newsinfo.inquirer.net/feed",
-          "status": "approved"
-        }
-      ]
-    },
-    "PK": {
-      "name": "Pakistan",
-      "language": "ur",
-      "publishers": [
-        {
-          "name": "BBC Urdu",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/urdu/rss.xml",
-          "feedDirectory": "https://www.bbc.com/urdu",
-          "status": "approved"
-        }
-      ]
-    },
-    "FR": {
-      "name": "France",
-      "language": "fr",
-      "publishers": [
-        {
-          "name": "France 24",
-          "domain": "france24.com",
-          "feed": "https://www.france24.com/fr/rss",
-          "feedDirectory": "https://www.france24.com/fr/rss",
-          "status": "approved"
-        }
-      ]
-    },
-    "DE": {
-      "name": "Germany",
-      "language": "de",
-      "publishers": [
-        {
-          "name": "Tagesschau",
-          "domain": "tagesschau.de",
-          "feed": "https://www.tagesschau.de/xml/rss2/",
-          "feedDirectory": "https://www.tagesschau.de/infoservices/rssfeeds-100.html",
-          "status": "approved"
-        }
-      ]
-    },
-    "IR": {
-      "name": "Iran, Islamic Rep.",
-      "language": "fa",
-      "publishers": [
-        {
-          "name": "BBC Persian",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/persian/rss.xml",
-          "feedDirectory": "https://www.bbc.com/persian",
-          "status": "approved"
-        }
-      ]
-    },
-    "CD": {
-      "name": "Congo, Dem. Rep.",
-      "language": "fr",
-      "publishers": [
-        {
-          "name": "Actualite.cd",
-          "domain": "actualite.cd",
-          "feed": "https://actualite.cd/rss.xml",
-          "feedDirectory": "https://actualite.cd/",
-          "status": "approved"
-        }
-      ]
-    },
-    "ET": {
-      "name": "Ethiopia",
-      "language": "am",
-      "publishers": [
-        {
-          "name": "BBC Amharic",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/amharic/rss.xml",
-          "feedDirectory": "https://www.bbc.com/amharic",
-          "status": "approved"
-        }
-      ]
-    },
-    "TH": {
-      "name": "Thailand",
-      "language": "th",
-      "publishers": [
-        {
-          "name": "BBC Thai",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/thai/rss.xml",
-          "feedDirectory": "https://www.bbc.com/thai",
-          "status": "approved"
-        }
-      ]
-    },
-    "IL": {
-      "name": "Israel",
-      "language": "he",
-      "publishers": [
-        {
-          "name": "ynet",
-          "domain": "ynet.co.il",
-          "feed": "https://www.ynet.co.il/Integration/StoryRss2.xml",
-          "feedDirectory": "https://www.ynet.co.il/Integration/StoryRss2.xml",
-          "status": "approved"
-        }
-      ]
-    },
-    "TZ": {
-      "name": "Tanzania",
-      "language": "sw",
-      "publishers": [
-        {
-          "name": "BBC News Swahili",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/swahili/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/swahili",
-          "status": "approved"
-        }
-      ]
-    },
-    "GB": {
-      "name": "United Kingdom",
-      "language": "en",
-      "publishers": [
-        {
-          "name": "BBC News UK",
-          "domain": "bbc.co.uk",
-          "feed": "https://feeds.bbci.co.uk/news/uk/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/news/uk",
-          "status": "approved"
-        }
-      ]
-    },
-    "ES": {
-      "name": "Spain",
-      "language": "es",
-      "publishers": [
-        {
-          "name": "El País",
-          "domain": "elpais.com",
-          "feed": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
-          "discoveredFrom": "https://elpais.com/",
-          "status": "approved"
-        }
-      ]
-    },
-    "IQ": {
-      "name": "Iraq",
-      "language": "ar",
-      "publishers": [
-        {
-          "name": "BBC Arabic",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/arabic",
-          "status": "approved"
-        }
-      ]
-    },
-    "KE": {
-      "name": "Kenya",
-      "language": "sw",
-      "publishers": [
-        {
-          "name": "BBC News Swahili",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/swahili/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/swahili",
-          "status": "approved"
-        }
-      ]
-    },
-    "CO": {
-      "name": "Colombia",
-      "language": "es",
-      "publishers": [
-        {
-          "name": "BBC Mundo",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/mundo",
-          "status": "approved"
-        }
-      ]
-    },
-    "SD": {
-      "name": "Sudan",
-      "language": "ar",
-      "publishers": [
-        {
-          "name": "BBC Arabic",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/arabic",
-          "status": "approved"
-        }
-      ]
-    },
-    "UG": {
-      "name": "Uganda",
-      "language": "sw",
-      "publishers": [
-        {
-          "name": "BBC News Swahili",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/swahili/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/swahili",
-          "status": "approved"
-        }
-      ]
-    },
-    "DZ": {
-      "name": "Algeria",
-      "language": "ar",
-      "publishers": [
-        {
-          "name": "BBC Arabic",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/arabic",
-          "status": "approved"
-        }
-      ]
-    },
-    "AF": {
-      "name": "Afghanistan",
-      "language": "fa",
-      "publishers": [
-        {
-          "name": "BBC Persian",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/persian/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/persian",
-          "status": "approved"
-        }
-      ]
-    },
-    "YE": {
-      "name": "Yemen, Rep.",
-      "language": "ar",
-      "publishers": [
-        {
-          "name": "BBC Arabic",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/arabic",
-          "status": "approved"
-        }
-      ]
-    },
-    "AO": {
-      "name": "Angola",
-      "language": "pt",
-      "publishers": [
-        {
-          "name": "BBC Portuguese",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/portuguese/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/portuguese",
-          "status": "approved"
-        }
-      ]
-    },
-    "MA": {
-      "name": "Morocco",
-      "language": "ar",
-      "publishers": [
-        {
-          "name": "Hespress",
-          "domain": "hespress.com",
-          "feed": "https://www.hespress.com/feed",
-          "discoveredFrom": "https://www.hespress.com/",
-          "status": "approved"
-        }
-      ]
-    },
-    "UZ": {
-      "name": "Uzbekistan",
-      "language": "ru",
-      "publishers": [
-        {
-          "name": "BBC Russian",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/russian/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/russian",
-          "status": "approved"
-        }
-      ]
-    },
-    "SA": {
-      "name": "Saudi Arabia",
-      "language": "ar",
-      "publishers": [
-        {
-          "name": "BBC Arabic",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/arabic",
-          "status": "approved"
-        }
-      ]
-    },
-    "MZ": {
-      "name": "Mozambique",
-      "language": "pt",
-      "publishers": [
-        {
-          "name": "BBC Portuguese",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/portuguese/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/portuguese",
-          "status": "approved"
-        }
-      ]
-    },
-    "MG": {
-      "name": "Madagascar",
-      "language": "fr",
-      "publishers": [
-        {
-          "name": "RFI",
-          "domain": "rfi.fr",
-          "feed": "https://www.rfi.fr/fr/rss",
-          "discoveredFrom": "https://www.rfi.fr/fr/",
-          "status": "approved"
-        }
-      ]
-    },
-    "CI": {
-      "name": "Cote d'Ivoire",
-      "language": "fr",
-      "publishers": [
-        {
-          "name": "RFI",
-          "domain": "rfi.fr",
-          "feed": "https://www.rfi.fr/fr/rss",
-          "discoveredFrom": "https://www.rfi.fr/fr/",
-          "status": "approved"
-        }
-      ]
-    },
-    "CM": {
-      "name": "Cameroon",
-      "language": "fr",
-      "publishers": [
-        {
-          "name": "RFI",
-          "domain": "rfi.fr",
-          "feed": "https://www.rfi.fr/fr/rss",
-          "discoveredFrom": "https://www.rfi.fr/fr/",
-          "status": "approved"
-        }
-      ]
-    },
-    "NP": {
-      "name": "Nepal",
-      "language": "ne",
-      "publishers": [
-        {
-          "name": "BBC Nepali",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/nepali/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/nepali",
-          "status": "approved"
-        }
-      ]
-    },
-    "VE": {
-      "name": "Venezuela, RB",
-      "language": "es",
-      "publishers": [
-        {
-          "name": "BBC Mundo",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/mundo",
-          "status": "approved"
-        }
-      ]
-    },
-    "NE": {
-      "name": "Niger",
-      "language": "fr",
-      "publishers": [
-        {
-          "name": "RFI",
-          "domain": "rfi.fr",
-          "feed": "https://www.rfi.fr/fr/rss",
-          "discoveredFrom": "https://www.rfi.fr/fr/",
-          "status": "approved"
-        }
-      ]
-    },
-    "AU": {
-      "name": "Australia",
-      "language": "en",
-      "publishers": [
-        {
-          "name": "ABC News Australia",
-          "domain": "abc.net.au",
-          "feed": "https://www.abc.net.au/news/feed/51120/rss.xml",
-          "discoveredFrom": "https://www.abc.net.au/news/",
-          "status": "approved"
-        }
-      ]
-    },
-    "SY": {
-      "name": "Syrian Arab Republic",
-      "language": "ar",
-      "publishers": [
-        {
-          "name": "BBC Arabic",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/arabic",
-          "status": "approved"
-        }
-      ]
-    },
-    "ML": {
-      "name": "Mali",
-      "language": "fr",
-      "publishers": [
-        {
-          "name": "RFI",
-          "domain": "rfi.fr",
-          "feed": "https://www.rfi.fr/fr/rss",
-          "discoveredFrom": "https://www.rfi.fr/fr/",
-          "status": "approved"
-        }
-      ]
-    },
-    "BF": {
-      "name": "Burkina Faso",
-      "language": "fr",
-      "publishers": [
-        {
-          "name": "RFI",
-          "domain": "rfi.fr",
-          "feed": "https://www.rfi.fr/fr/rss",
-          "discoveredFrom": "https://www.rfi.fr/fr/",
-          "status": "approved"
-        }
-      ]
-    },
-    "LK": {
-      "name": "Sri Lanka",
-      "language": "si",
-      "publishers": [
-        {
-          "name": "BBC Sinhala",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/sinhala/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/sinhala",
-          "status": "approved"
-        }
-      ]
-    },
-    "TD": {
-      "name": "Chad",
-      "language": "ar",
-      "publishers": [
-        {
-          "name": "BBC Arabic",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/arabic",
-          "status": "approved"
-        }
-      ]
-    },
-    "CL": {
-      "name": "Chile",
-      "language": "es",
-      "publishers": [
-        {
-          "name": "BBC Mundo",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/mundo",
-          "status": "approved"
-        }
-      ]
-    },
-    "SO": {
-      "name": "Somalia, Fed. Rep.",
-      "language": "ar",
-      "publishers": [
-        {
-          "name": "BBC Arabic",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/arabic",
-          "status": "approved"
-        }
-      ]
-    },
-    "RO": {
-      "name": "Romania",
-      "language": "ro",
-      "publishers": [
-        {
-          "name": "Digi24",
-          "domain": "digi24.ro",
-          "feed": "https://www.digi24.ro/rss",
-          "discoveredFrom": "https://www.digi24.ro/",
-          "status": "approved"
-        }
-      ]
-    },
-    "SN": {
-      "name": "Senegal",
-      "language": "fr",
-      "publishers": [
-        {
-          "name": "RFI",
-          "domain": "rfi.fr",
-          "feed": "https://www.rfi.fr/fr/rss",
-          "discoveredFrom": "https://www.rfi.fr/fr/",
-          "status": "approved"
-        }
-      ]
-    },
-    "GT": {
-      "name": "Guatemala",
-      "language": "es",
-      "publishers": [
-        {
-          "name": "BBC Mundo",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/mundo",
-          "status": "approved"
-        }
-      ]
-    },
-    "EC": {
-      "name": "Ecuador",
-      "language": "es",
-      "publishers": [
-        {
-          "name": "BBC Mundo",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/mundo",
-          "status": "approved"
-        }
-      ]
-    },
-    "GN": {
-      "name": "Guinea",
-      "language": "fr",
-      "publishers": [
-        {
-          "name": "RFI",
-          "domain": "rfi.fr",
-          "feed": "https://www.rfi.fr/fr/rss",
-          "discoveredFrom": "https://www.rfi.fr/fr/",
-          "status": "approved"
-        }
-      ]
-    },
-    "GH": {
-      "name": "Ghana",
-      "language": "en",
-      "publishers": [
-        {
-          "name": "MyJoyOnline",
-          "domain": "myjoyonline.com",
-          "feed": "https://www.myjoyonline.com/feed/",
-          "discoveredFrom": "https://www.myjoyonline.com/",
-          "status": "approved"
-        }
-      ]
-    },
-    "BE": {
-      "name": "Belgium",
-      "language": "de",
-      "publishers": [
-        {
-          "name": "Deutsche Welle",
-          "domain": "dw.com",
-          "feed": "https://rss.dw.com/rdf/rss-de-all",
-          "discoveredFrom": "https://www.dw.com/de/",
-          "status": "approved"
-        }
-      ]
-    },
-    "TN": {
-      "name": "Tunisia",
-      "language": "ar",
-      "publishers": [
-        {
-          "name": "BBC Arabic",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/arabic",
-          "status": "approved"
-        }
-      ]
-    },
-    "BJ": {
-      "name": "Benin",
-      "language": "fr",
-      "publishers": [
-        {
-          "name": "RFI",
-          "domain": "rfi.fr",
-          "feed": "https://www.rfi.fr/fr/rss",
-          "discoveredFrom": "https://www.rfi.fr/fr/",
-          "status": "approved"
-        }
-      ]
-    },
-    "RW": {
-      "name": "Rwanda",
-      "language": "fr",
-      "publishers": [
-        {
-          "name": "RFI",
-          "domain": "rfi.fr",
-          "feed": "https://www.rfi.fr/fr/rss",
-          "discoveredFrom": "https://www.rfi.fr/fr/",
-          "status": "approved"
-        }
-      ]
-    },
-    "BI": {
-      "name": "Burundi",
-      "language": "fr",
-      "publishers": [
-        {
-          "name": "RFI",
-          "domain": "rfi.fr",
-          "feed": "https://www.rfi.fr/fr/rss",
-          "discoveredFrom": "https://www.rfi.fr/fr/",
-          "status": "approved"
-        }
-      ]
-    },
-    "HT": {
-      "name": "Haiti",
-      "language": "fr",
-      "publishers": [
-        {
-          "name": "RFI",
-          "domain": "rfi.fr",
-          "feed": "https://www.rfi.fr/fr/rss",
-          "discoveredFrom": "https://www.rfi.fr/fr/",
-          "status": "approved"
-        }
-      ]
-    },
-    "MW": {
-      "name": "Malawi",
-      "language": "en",
-      "publishers": [
-        {
-          "name": "Nyasa Times",
-          "domain": "nyasatimes.com",
-          "feed": "https://www.nyasatimes.com/feed/",
-          "discoveredFrom": "https://www.nyasatimes.com/",
-          "status": "approved"
-        }
-      ]
-    },
-    "ZM": {
-      "name": "Zambia",
-      "language": "en",
-      "publishers": [
-        {
-          "name": "Lusaka Times",
-          "domain": "lusakatimes.com",
-          "feed": "https://www.lusakatimes.com/feed/",
-          "discoveredFrom": "https://www.lusakatimes.com/",
-          "status": "approved"
-        }
-      ]
-    },
-    "SS": {
-      "name": "South Sudan",
-      "language": "en",
-      "publishers": [
-        {
-          "name": "Sudans Post",
-          "domain": "sudanspost.com",
-          "feed": "https://www.sudanspost.com/feed/",
-          "discoveredFrom": "https://www.sudanspost.com/",
-          "status": "approved"
-        }
-      ]
-    },
-    "JO": {
-      "name": "Jordan",
-      "language": "ar",
-      "publishers": [
-        {
-          "name": "BBC Arabic",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/arabic",
-          "status": "approved"
-        }
-      ]
-    },
-    "DO": {
-      "name": "Dominican Republic",
-      "language": "es",
-      "publishers": [
-        {
-          "name": "BBC Mundo",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/mundo",
-          "status": "approved"
-        }
-      ]
-    },
-    "CA": {
-      "name": "Canada",
-      "language": "fr",
-      "publishers": [
-        {
-          "name": "RFI",
-          "domain": "rfi.fr",
-          "feed": "https://www.rfi.fr/fr/rss",
-          "discoveredFrom": "https://www.rfi.fr/fr/",
-          "status": "approved"
-        }
-      ]
-    },
-    "AE": {
-      "name": "United Arab Emirates",
-      "language": "ar",
-      "publishers": [
-        {
-          "name": "BBC Arabic",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/arabic",
-          "status": "approved"
-        }
-      ]
-    },
-    "HN": {
-      "name": "Honduras",
-      "language": "es",
-      "publishers": [
-        {
-          "name": "BBC Mundo",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/mundo",
-          "status": "approved"
-        }
-      ]
-    },
-    "CU": {
-      "name": "Cuba",
-      "language": "es",
-      "publishers": [
-        {
-          "name": "BBC Mundo",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/mundo",
-          "status": "approved"
-        }
-      ]
-    },
-    "CZ": {
-      "name": "Czechia",
-      "language": "cs",
-      "publishers": [
-        {
-          "name": "Český rozhlas",
-          "domain": "irozhlas.cz",
-          "feed": "https://www.irozhlas.cz/rss/irozhlas",
-          "discoveredFrom": "https://www.irozhlas.cz/",
-          "status": "approved"
-        }
-      ]
-    },
-    "PT": {
-      "name": "Portugal",
-      "language": "pt",
-      "publishers": [
-        {
-          "name": "BBC Portuguese",
-          "domain": "bbc.com",
-          "feed": "https://feeds.bbci.co.uk/portuguese/rss.xml",
-          "discoveredFrom": "https://www.bbc.com/portuguese",
-          "status": "approved"
-        }
-      ]
-    },
-    "SE": {
-      "name": "Sweden",
-      "language": "sv",
-      "publishers": [
-        {
-          "name": "SVT",
-          "domain": "svt.se",
-          "feed": "https://www.svt.se/nyheter/rss.xml",
-          "feedDirectory": "https://www.svt.se/nyheter",
-          "status": "approved"
-        }
-      ]
-    },
-    "GR": {
-      "name": "Greece",
-      "language": "el",
-      "publishers": [
-        {
-          "name": "ERT News",
-          "domain": "ertnews.gr",
-          "feed": "https://www.ertnews.gr/feed/",
-          "feedDirectory": "https://www.ertnews.gr/",
-          "status": "approved"
-        }
-      ]
-    },
-    "HU": {
-      "name": "Hungary",
-      "language": "hu",
-      "publishers": [
-        {
-          "name": "HVG",
-          "domain": "hvg.hu",
-          "feed": "https://hvg.hu/rss",
-          "feedDirectory": "https://hvg.hu/rss",
-          "status": "approved"
-        }
-      ]
-    },
-    "AT": {
-      "name": "Austria",
-      "language": "de",
-      "publishers": [
-        {
-          "name": "ORF",
-          "domain": "orf.at",
-          "feed": "https://rss.orf.at/news.xml",
-          "feedDirectory": "https://orf.at/",
-          "status": "approved"
-        }
-      ]
-    },
-    "NO": {
-      "name": "Norway",
-      "language": "nb",
-      "publishers": [
-        {
-          "name": "NRK",
-          "domain": "nrk.no",
-          "feed": "https://www.nrk.no/toppsaker.rss",
-          "feedDirectory": "https://www.nrk.no/",
-          "status": "approved"
-        }
-      ]
-    },
-    "FI": {
-      "name": "Finland",
-      "language": "fi",
-      "publishers": [
-        {
-          "name": "Yle",
-          "domain": "yle.fi",
-          "feed": "https://yle.fi/uutiset/rss/uutiset.rss",
-          "feedDirectory": "https://yle.fi/uutiset",
-          "status": "approved"
-        }
-      ]
-    },
-    "DK": {
-      "name": "Denmark",
-      "language": "da",
-      "publishers": [
-        {
-          "name": "DR",
-          "domain": "dr.dk",
-          "feed": "https://www.dr.dk/nyheder/service/feeds/allenyheder",
-          "feedDirectory": "https://www.dr.dk/nyheder",
-          "status": "approved"
-        }
-      ]
-    },
-    "RS": {
-      "name": "Serbia",
-      "language": "sr",
-      "publishers": [
-        {
-          "name": "Radio Television of Serbia",
-          "domain": "rts.rs",
-          "feed": "https://www.rts.rs/page/stories/sr/rss/1301/vesti.html",
-          "feedDirectory": "https://www.rts.rs/",
-          "status": "approved"
-        }
-      ]
-    },
-    "LV": {
-      "name": "Latvia",
-      "language": "lv",
-      "publishers": [
-        {
-          "name": "LSM",
-          "domain": "lsm.lv",
-          "feed": "https://www.lsm.lv/rss/",
-          "feedDirectory": "https://www.lsm.lv/",
-          "status": "approved"
-        }
-      ]
-    },
-    "EE": {
-      "name": "Estonia",
-      "language": "et",
-      "publishers": [
-        {
-          "name": "ERR",
-          "domain": "err.ee",
-          "feed": "https://www.err.ee/rss",
-          "feedDirectory": "https://www.err.ee/",
-          "status": "approved"
-        }
-      ]
-    },
-    "LT": {
-      "name": "Lithuania",
-      "language": "lt",
-      "publishers": [
-        {
-          "name": "LRT",
-          "domain": "lrt.lt",
-          "feed": "https://www.lrt.lt/?rss",
-          "feedDirectory": "https://www.lrt.lt/",
-          "status": "approved"
-        }
-      ]
-    },
-    "AM": {
-      "name": "Armenia",
-      "language": "hy",
-      "publishers": [
-        {
-          "name": "NEWS.am",
-          "domain": "news.am",
-          "feed": "https://news.am/arm/rss",
-          "feedDirectory": "https://news.am/hy/",
-          "status": "approved"
-        }
-      ]
-    },
-    "BA": {
-      "name": "Bosnia and Herzegovina",
-      "language": "bs",
-      "publishers": [
-        {
-          "name": "Klix",
-          "domain": "klix.ba",
-          "feed": "https://www.klix.ba/rss",
-          "feedDirectory": "https://www.klix.ba/",
-          "status": "approved"
-        }
-      ]
-    },
-    "ME": {
-      "name": "Montenegro",
-      "language": "sr",
-      "publishers": [
-        {
-          "name": "Vijesti",
-          "domain": "vijesti.me",
-          "feed": "https://www.vijesti.me/rss",
-          "feedDirectory": "https://www.vijesti.me/",
-          "status": "approved"
-        }
-      ]
-    },
-    "MD": {
-      "name": "Moldova",
-      "language": "ro",
-      "publishers": [
-        {
-          "name": "Moldova 1",
-          "domain": "moldova1.md",
-          "feed": "https://moldova1.md/rss",
-          "feedDirectory": "https://moldova1.md/",
-          "status": "approved"
-        }
-      ]
+ "version": 1,
+ "policy": "Ground News is discovery-only; displayed headlines come from direct approved publisher feeds.",
+ "countries": {
+  "AE": {
+   "name": "United Arab Emirates",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "BBC Arabic",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/arabic",
+     "status": "approved"
     }
+   ]
+  },
+  "AF": {
+   "name": "Afghanistan",
+   "language": "fa",
+   "publishers": [
+    {
+     "name": "BBC Persian",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/persian/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/persian",
+     "status": "approved"
+    }
+   ]
+  },
+  "AG": {
+   "name": "Antigua and Barbuda",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Antigua Observer",
+     "domain": "antiguaobserver.com",
+     "feed": "https://www.antiguaobserver.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "AL": {
+   "name": "Albania",
+   "language": "sq",
+   "publishers": [
+    {
+     "name": "Balkanweb",
+     "domain": "balkanweb.com",
+     "feed": "https://www.balkanweb.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "AM": {
+   "name": "Armenia",
+   "language": "hy",
+   "publishers": [
+    {
+     "name": "NEWS.am",
+     "domain": "news.am",
+     "feed": "https://news.am/arm/rss",
+     "feedDirectory": "https://news.am/hy/",
+     "status": "approved"
+    }
+   ]
+  },
+  "AO": {
+   "name": "Angola",
+   "language": "pt",
+   "publishers": [
+    {
+     "name": "BBC Portuguese",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/portuguese",
+     "status": "approved"
+    }
+   ]
+  },
+  "AS": {
+   "name": "American Samoa",
+   "language": "sm",
+   "publishers": [
+    {
+     "name": "Samoa News",
+     "domain": "samoanews.com",
+     "feed": "https://www.samoanews.com/rss.xml",
+     "status": "approved"
+    }
+   ]
+  },
+  "AT": {
+   "name": "Austria",
+   "language": "de",
+   "publishers": [
+    {
+     "name": "ORF",
+     "domain": "orf.at",
+     "feed": "https://rss.orf.at/news.xml",
+     "feedDirectory": "https://orf.at/",
+     "status": "approved"
+    }
+   ]
+  },
+  "AU": {
+   "name": "Australia",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "ABC News Australia",
+     "domain": "abc.net.au",
+     "feed": "https://www.abc.net.au/news/feed/51120/rss.xml",
+     "discoveredFrom": "https://www.abc.net.au/news/",
+     "status": "approved"
+    }
+   ]
+  },
+  "AW": {
+   "name": "Aruba",
+   "language": "nl",
+   "publishers": [
+    {
+     "name": "24ora",
+     "domain": "24ora.com",
+     "feed": "https://24ora.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "AZ": {
+   "name": "Azerbaijan",
+   "language": "az",
+   "publishers": [
+    {
+     "name": "APA",
+     "domain": "apa.az",
+     "feed": "https://apa.az/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "BA": {
+   "name": "Bosnia and Herzegovina",
+   "language": "bs",
+   "publishers": [
+    {
+     "name": "Klix",
+     "domain": "klix.ba",
+     "feed": "https://www.klix.ba/rss",
+     "feedDirectory": "https://www.klix.ba/",
+     "status": "approved"
+    }
+   ]
+  },
+  "BB": {
+   "name": "Barbados",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Barbados Today",
+     "domain": "barbadostoday.bb",
+     "feed": "https://barbadostoday.bb/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "BD": {
+   "name": "Bangladesh",
+   "language": "bn",
+   "publishers": [
+    {
+     "name": "BBC News বাংলা",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/bengali/rss.xml",
+     "feedDirectory": "https://www.bbc.com/bengali",
+     "status": "approved"
+    }
+   ]
+  },
+  "BE": {
+   "name": "Belgium",
+   "language": "de",
+   "publishers": [
+    {
+     "name": "Deutsche Welle",
+     "domain": "dw.com",
+     "feed": "https://rss.dw.com/rdf/rss-de-all",
+     "discoveredFrom": "https://www.dw.com/de/",
+     "status": "approved"
+    }
+   ]
+  },
+  "BF": {
+   "name": "Burkina Faso",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "RFI",
+     "domain": "rfi.fr",
+     "feed": "https://www.rfi.fr/fr/rss",
+     "discoveredFrom": "https://www.rfi.fr/fr/",
+     "status": "approved"
+    }
+   ]
+  },
+  "BG": {
+   "name": "Bulgaria",
+   "language": "bg",
+   "publishers": [
+    {
+     "name": "Dnevnik",
+     "domain": "dnevnik.bg",
+     "feed": "https://www.dnevnik.bg/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "BH": {
+   "name": "Bahrain",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "News of Bahrain",
+     "domain": "newsofbahrain.com",
+     "feed": "https://www.newsofbahrain.com/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "BI": {
+   "name": "Burundi",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "RFI",
+     "domain": "rfi.fr",
+     "feed": "https://www.rfi.fr/fr/rss",
+     "discoveredFrom": "https://www.rfi.fr/fr/",
+     "status": "approved"
+    }
+   ]
+  },
+  "BJ": {
+   "name": "Benin",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "RFI",
+     "domain": "rfi.fr",
+     "feed": "https://www.rfi.fr/fr/rss",
+     "discoveredFrom": "https://www.rfi.fr/fr/",
+     "status": "approved"
+    }
+   ]
+  },
+  "BM": {
+   "name": "Bermuda",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Bernews",
+     "domain": "bernews.com",
+     "feed": "https://bernews.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "BN": {
+   "name": "Brunei Darussalam",
+   "language": "ms",
+   "publishers": [
+    {
+     "name": "The Scoop",
+     "domain": "thescoop.co",
+     "feed": "https://thescoop.co/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Bolivia",
+   "language": "ay",
+   "publishers": [
+    {
+     "name": "Página Siete",
+     "domain": "paginasiete.bo",
+     "feed": "https://www.paginasiete.bo/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "BR": {
+   "name": "Brazil",
+   "language": "pt",
+   "publishers": [
+    {
+     "name": "G1",
+     "domain": "g1.globo.com",
+     "feed": "https://g1.globo.com/rss/g1/",
+     "feedDirectory": "https://g1.globo.com/rss/",
+     "status": "approved"
+    }
+   ]
+  },
+  "BS": {
+   "name": "Bahamas, The",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Bahamas Press",
+     "domain": "bahamaspress.com",
+     "feed": "https://www.bahamaspress.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "BT": {
+   "name": "Bhutan",
+   "language": "dz",
+   "publishers": [
+    {
+     "name": "Bhutan Broadcasting",
+     "domain": "bbs.bt",
+     "feed": "https://www.bbs.bt/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "BY": {
+   "name": "Belarus",
+   "language": "be",
+   "publishers": [
+    {
+     "name": "Racyja",
+     "domain": "racyja.com",
+     "feed": "https://www.racyja.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "BZ": {
+   "name": "Belize",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "Breaking Belize News",
+     "domain": "breakingbelizenews.com",
+     "feed": "https://www.breakingbelizenews.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "CA": {
+   "name": "Canada",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "RFI",
+     "domain": "rfi.fr",
+     "feed": "https://www.rfi.fr/fr/rss",
+     "discoveredFrom": "https://www.rfi.fr/fr/",
+     "status": "approved"
+    }
+   ]
+  },
+  "CD": {
+   "name": "Congo, Dem. Rep.",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "Actualite.cd",
+     "domain": "actualite.cd",
+     "feed": "https://actualite.cd/rss.xml",
+     "feedDirectory": "https://actualite.cd/",
+     "status": "approved"
+    }
+   ]
+  },
+  "CF": {
+   "name": "Central African Republic",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "Corbeau News",
+     "domain": "corbeaunews-centrafrique.org",
+     "feed": "https://corbeaunews-centrafrique.org/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "CG": {
+   "name": "Congo, Rep.",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "ADIAC",
+     "domain": "adiac-congo.com",
+     "feed": "https://www.adiac-congo.com/rss.xml",
+     "status": "approved"
+    }
+   ]
+  },
+  "CH": {
+   "name": "Switzerland",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "SRF",
+     "domain": "srf.ch",
+     "feed": "https://www.srf.ch/news/bnf/rss/1646",
+     "status": "approved"
+    }
+   ]
+  },
+  "CI": {
+   "name": "Cote d'Ivoire",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "RFI",
+     "domain": "rfi.fr",
+     "feed": "https://www.rfi.fr/fr/rss",
+     "discoveredFrom": "https://www.rfi.fr/fr/",
+     "status": "approved"
+    }
+   ]
+  },
+  "CL": {
+   "name": "Chile",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "BBC Mundo",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/mundo",
+     "status": "approved"
+    }
+   ]
+  },
+  "CM": {
+   "name": "Cameroon",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "RFI",
+     "domain": "rfi.fr",
+     "feed": "https://www.rfi.fr/fr/rss",
+     "discoveredFrom": "https://www.rfi.fr/fr/",
+     "status": "approved"
+    }
+   ]
+  },
+  "CN": {
+   "name": "China",
+   "language": "zh",
+   "publishers": [
+    {
+     "name": "China News Service",
+     "domain": "chinanews.com.cn",
+     "feed": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+     "feedDirectory": "https://www.chinanews.com.cn/rss/",
+     "status": "approved"
+    }
+   ]
+  },
+  "CO": {
+   "name": "Colombia",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "BBC Mundo",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/mundo",
+     "status": "approved"
+    }
+   ]
+  },
+  "CR": {
+   "name": "Costa Rica",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "La Nación",
+     "domain": "nacion.com",
+     "feed": "https://www.nacion.com/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "CU": {
+   "name": "Cuba",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "BBC Mundo",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/mundo",
+     "status": "approved"
+    }
+   ]
+  },
+  "CV": {
+   "name": "Cabo Verde",
+   "language": "pt",
+   "publishers": [
+    {
+     "name": "Expresso das Ilhas",
+     "domain": "expressodasilhas.cv",
+     "feed": "https://expressodasilhas.cv/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "CW": {
+   "name": "Curacao",
+   "language": "nl",
+   "publishers": [
+    {
+     "name": "NU.cw",
+     "domain": "nu.cw",
+     "feed": "https://nu.cw/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "CY": {
+   "name": "Cyprus",
+   "language": "el",
+   "publishers": [
+    {
+     "name": "Cyprus Mail",
+     "domain": "cyprus-mail.com",
+     "feed": "https://cyprus-mail.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "CZ": {
+   "name": "Czechia",
+   "language": "cs",
+   "publishers": [
+    {
+     "name": "Český rozhlas",
+     "domain": "irozhlas.cz",
+     "feed": "https://www.irozhlas.cz/rss/irozhlas",
+     "discoveredFrom": "https://www.irozhlas.cz/",
+     "status": "approved"
+    }
+   ]
+  },
+  "DE": {
+   "name": "Germany",
+   "language": "de",
+   "publishers": [
+    {
+     "name": "Tagesschau",
+     "domain": "tagesschau.de",
+     "feed": "https://www.tagesschau.de/xml/rss2/",
+     "feedDirectory": "https://www.tagesschau.de/infoservices/rssfeeds-100.html",
+     "status": "approved"
+    }
+   ]
+  },
+  "DJ": {
+   "name": "Djibouti",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "La Nation",
+     "domain": "lanation.dj",
+     "feed": "https://www.lanation.dj/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "DK": {
+   "name": "Denmark",
+   "language": "da",
+   "publishers": [
+    {
+     "name": "DR",
+     "domain": "dr.dk",
+     "feed": "https://www.dr.dk/nyheder/service/feeds/allenyheder",
+     "feedDirectory": "https://www.dr.dk/nyheder",
+     "status": "approved"
+    }
+   ]
+  },
+  "DM": {
+   "name": "Dominica",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Dominica News Online",
+     "domain": "dominicanewsonline.com",
+     "feed": "https://dominicanewsonline.com/news/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "DO": {
+   "name": "Dominican Republic",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "BBC Mundo",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/mundo",
+     "status": "approved"
+    }
+   ]
+  },
+  "DZ": {
+   "name": "Algeria",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "BBC Arabic",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/arabic",
+     "status": "approved"
+    }
+   ]
+  },
+  "EC": {
+   "name": "Ecuador",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "BBC Mundo",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/mundo",
+     "status": "approved"
+    }
+   ]
+  },
+  "EE": {
+   "name": "Estonia",
+   "language": "et",
+   "publishers": [
+    {
+     "name": "ERR",
+     "domain": "err.ee",
+     "feed": "https://www.err.ee/rss",
+     "feedDirectory": "https://www.err.ee/",
+     "status": "approved"
+    }
+   ]
+  },
+  "EG": {
+   "name": "Egypt, Arab Rep.",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "AlMasry AlYoum",
+     "domain": "almasryalyoum.com",
+     "feed": "https://www.almasryalyoum.com/rss/rssfeeds",
+     "feedDirectory": "https://www.almasryalyoum.com/rss/rssfeeds",
+     "status": "approved"
+    }
+   ]
+  },
+  "ER": {
+   "name": "Eritrea",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "Shabait",
+     "domain": "shabait.com",
+     "feed": "https://shabait.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "ES": {
+   "name": "Spain",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "El País",
+     "domain": "elpais.com",
+     "feed": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+     "discoveredFrom": "https://elpais.com/",
+     "status": "approved"
+    }
+   ]
+  },
+  "ET": {
+   "name": "Ethiopia",
+   "language": "am",
+   "publishers": [
+    {
+     "name": "BBC Amharic",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/amharic/rss.xml",
+     "feedDirectory": "https://www.bbc.com/amharic",
+     "status": "approved"
+    }
+   ]
+  },
+  "FI": {
+   "name": "Finland",
+   "language": "fi",
+   "publishers": [
+    {
+     "name": "Yle",
+     "domain": "yle.fi",
+     "feed": "https://yle.fi/uutiset/rss/uutiset.rss",
+     "feedDirectory": "https://yle.fi/uutiset",
+     "status": "approved"
+    }
+   ]
+  },
+  "FJ": {
+   "name": "Fiji",
+   "language": "fj",
+   "publishers": [
+    {
+     "name": "FBC News",
+     "domain": "fbcnews.com.fj",
+     "feed": "https://www.fbcnews.com.fj/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "FO": {
+   "name": "Faroe Islands",
+   "language": "da",
+   "publishers": [
+    {
+     "name": "Kringvarp Føroya",
+     "domain": "kvf.fo",
+     "feed": "https://kvf.fo/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "FR": {
+   "name": "France",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "France 24",
+     "domain": "france24.com",
+     "feed": "https://www.france24.com/fr/rss",
+     "feedDirectory": "https://www.france24.com/fr/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "GA": {
+   "name": "Gabon",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "Gabon Review",
+     "domain": "gabonreview.com",
+     "feed": "https://gabonreview.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "GB": {
+   "name": "United Kingdom",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "BBC News UK",
+     "domain": "bbc.co.uk",
+     "feed": "https://feeds.bbci.co.uk/news/uk/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/news/uk",
+     "status": "approved"
+    }
+   ]
+  },
+  "GD": {
+   "name": "Grenada",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Now Grenada",
+     "domain": "nowgrenada.com",
+     "feed": "https://nowgrenada.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "GE": {
+   "name": "Georgia",
+   "language": "ka",
+   "publishers": [
+    {
+     "name": "Civil Georgia",
+     "domain": "civil.ge",
+     "feed": "https://civil.ge/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "GH": {
+   "name": "Ghana",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "MyJoyOnline",
+     "domain": "myjoyonline.com",
+     "feed": "https://www.myjoyonline.com/feed/",
+     "discoveredFrom": "https://www.myjoyonline.com/",
+     "status": "approved"
+    }
+   ]
+  },
+  "GI": {
+   "name": "Gibraltar",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Gibraltar Chronicle",
+     "domain": "chronicle.gi",
+     "feed": "https://www.chronicle.gi/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "GL": {
+   "name": "Greenland",
+   "language": "kl",
+   "publishers": [
+    {
+     "name": "KNR",
+     "domain": "knr.gl",
+     "feed": "https://knr.gl/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "GN": {
+   "name": "Guinea",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "RFI",
+     "domain": "rfi.fr",
+     "feed": "https://www.rfi.fr/fr/rss",
+     "discoveredFrom": "https://www.rfi.fr/fr/",
+     "status": "approved"
+    }
+   ]
+  },
+  "GQ": {
+   "name": "Equatorial Guinea",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "AhoraEG",
+     "domain": "ahoraeg.com",
+     "feed": "https://ahoraeg.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "GR": {
+   "name": "Greece",
+   "language": "el",
+   "publishers": [
+    {
+     "name": "ERT News",
+     "domain": "ertnews.gr",
+     "feed": "https://www.ertnews.gr/feed/",
+     "feedDirectory": "https://www.ertnews.gr/",
+     "status": "approved"
+    }
+   ]
+  },
+  "GT": {
+   "name": "Guatemala",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "BBC Mundo",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/mundo",
+     "status": "approved"
+    }
+   ]
+  },
+  "GY": {
+   "name": "Guyana",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Kaieteur News",
+     "domain": "kaieteurnewsonline.com",
+     "feed": "https://www.kaieteurnewsonline.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "HK": {
+   "name": "Hong Kong SAR, China",
+   "language": "zh",
+   "publishers": [
+    {
+     "name": "Hong Kong Free Press",
+     "domain": "hongkongfp.com",
+     "feed": "https://hongkongfp.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "HN": {
+   "name": "Honduras",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "BBC Mundo",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/mundo",
+     "status": "approved"
+    }
+   ]
+  },
+  "HR": {
+   "name": "Croatia",
+   "language": "hr",
+   "publishers": [
+    {
+     "name": "Index",
+     "domain": "index.hr",
+     "feed": "https://www.index.hr/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "HT": {
+   "name": "Haiti",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "RFI",
+     "domain": "rfi.fr",
+     "feed": "https://www.rfi.fr/fr/rss",
+     "discoveredFrom": "https://www.rfi.fr/fr/",
+     "status": "approved"
+    }
+   ]
+  },
+  "HU": {
+   "name": "Hungary",
+   "language": "hu",
+   "publishers": [
+    {
+     "name": "HVG",
+     "domain": "hvg.hu",
+     "feed": "https://hvg.hu/rss",
+     "feedDirectory": "https://hvg.hu/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "ID": {
+   "name": "Indonesia",
+   "language": "id",
+   "publishers": [
+    {
+     "name": "CNBC Indonesia",
+     "domain": "cnbcindonesia.com",
+     "feed": "https://www.cnbcindonesia.com/rss",
+     "discoveredFrom": "https://ground.news/interest/indonesia",
+     "status": "approved"
+    }
+   ]
+  },
+  "IE": {
+   "name": "Ireland",
+   "language": "ga",
+   "publishers": [
+    {
+     "name": "The Journal",
+     "domain": "thejournal.ie",
+     "feed": "https://www.thejournal.ie/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "IL": {
+   "name": "Israel",
+   "language": "he",
+   "publishers": [
+    {
+     "name": "ynet",
+     "domain": "ynet.co.il",
+     "feed": "https://www.ynet.co.il/Integration/StoryRss2.xml",
+     "feedDirectory": "https://www.ynet.co.il/Integration/StoryRss2.xml",
+     "status": "approved"
+    }
+   ]
+  },
+  "IM": {
+   "name": "Isle of Man",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Isle of Man Today",
+     "domain": "iomtoday.co.im",
+     "feed": "https://www.iomtoday.co.im/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "IN": {
+   "name": "India",
+   "language": "hi",
+   "publishers": [
+    {
+     "name": "Dainik Bhaskar",
+     "domain": "bhaskar.com",
+     "feed": "https://www.bhaskar.com/rss-v1--category-1061.xml",
+     "discoveredFrom": "https://ground.news/interest/india",
+     "feedDirectory": "https://www.bhaskar.com/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "IQ": {
+   "name": "Iraq",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "BBC Arabic",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/arabic",
+     "status": "approved"
+    }
+   ]
+  },
+  "IR": {
+   "name": "Iran, Islamic Rep.",
+   "language": "fa",
+   "publishers": [
+    {
+     "name": "BBC Persian",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/persian/rss.xml",
+     "feedDirectory": "https://www.bbc.com/persian",
+     "status": "approved"
+    }
+   ]
+  },
+  "IS": {
+   "name": "Iceland",
+   "language": "is",
+   "publishers": [
+    {
+     "name": "RÚV alt",
+     "domain": "ruv.is",
+     "feed": "https://www.ruv.is/rss/frettir",
+     "status": "approved"
+    }
+   ]
+  },
+  "IT": {
+   "name": "Italy",
+   "language": "it",
+   "publishers": [
+    {
+     "name": "ANSA",
+     "domain": "ansa.it",
+     "feed": "https://www.ansa.it/sito/ansait_rss.xml",
+     "feedDirectory": "https://www.ansa.it/",
+     "status": "approved"
+    }
+   ]
+  },
+  "JG": {
+   "name": "Channel Islands",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Jersey Evening Post",
+     "domain": "jerseyeveningpost.com",
+     "feed": "https://www.jerseyeveningpost.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "JM": {
+   "name": "Jamaica",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Jamaica Observer",
+     "domain": "jamaicaobserver.com",
+     "feed": "https://www.jamaicaobserver.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "JO": {
+   "name": "Jordan",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "BBC Arabic",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/arabic",
+     "status": "approved"
+    }
+   ]
+  },
+  "JP": {
+   "name": "Japan",
+   "language": "ja",
+   "publishers": [
+    {
+     "name": "Asahi Shimbun",
+     "domain": "asahi.com",
+     "feed": "https://www.asahi.com/rss/asahi/newsheadlines.rdf",
+     "feedDirectory": "https://www.asahi.com/rss/",
+     "status": "approved"
+    }
+   ]
+  },
+  "KE": {
+   "name": "Kenya",
+   "language": "sw",
+   "publishers": [
+    {
+     "name": "BBC News Swahili",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/swahili/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/swahili",
+     "status": "approved"
+    }
+   ]
+  },
+  "KG": {
+   "name": "Kyrgyz Republic",
+   "language": "ky",
+   "publishers": [
+    {
+     "name": "AKIpress",
+     "domain": "akipress.com",
+     "feed": "https://akipress.com/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "KH": {
+   "name": "Cambodia",
+   "language": "km",
+   "publishers": [
+    {
+     "name": "Phnom Penh Post",
+     "domain": "phnompenhpost.com",
+     "feed": "https://www.phnompenhpost.com/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "KI": {
+   "name": "Kiribati",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "RNZ Pacific",
+     "domain": "rnz.co.nz",
+     "feed": "https://www.rnz.co.nz/rss/pacific.xml",
+     "status": "approved"
+    }
+   ]
+  },
+  "KM": {
+   "name": "Comoros",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "Comores Infos",
+     "domain": "comoresinfos.net",
+     "feed": "https://www.comoresinfos.net/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "KN": {
+   "name": "St. Kitts and Nevis",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "SKN News",
+     "domain": "sknnews.com",
+     "feed": "https://www.sknnews.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "KP": {
+   "name": "Korea, Dem. People's Rep.",
+   "language": "ko",
+   "publishers": [
+    {
+     "name": "NK News",
+     "domain": "nknews.org",
+     "feed": "https://www.nknews.org/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "KR": {
+   "name": "Korea, Rep.",
+   "language": "ko",
+   "publishers": [
+    {
+     "name": "Yonhap News Agency",
+     "domain": "yna.co.kr",
+     "feed": "https://www.yna.co.kr/rss/news.xml",
+     "feedDirectory": "https://www.yna.co.kr/news",
+     "status": "approved"
+    }
+   ]
+  },
+  "KY": {
+   "name": "Cayman Islands",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Cayman Compass",
+     "domain": "caymancompass.com",
+     "feed": "https://www.caymancompass.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "KZ": {
+   "name": "Kazakhstan",
+   "language": "kk",
+   "publishers": [
+    {
+     "name": "Kursiv",
+     "domain": "kursiv.media",
+     "feed": "https://kz.kursiv.media/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "LA": {
+   "name": "Lao PDR",
+   "language": "lo",
+   "publishers": [
+    {
+     "name": "Lao Voices",
+     "domain": "laovoices.com",
+     "feed": "https://laovoices.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "LB": {
+   "name": "Lebanon",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "Al-Modon",
+     "domain": "almodon.com",
+     "feed": "https://www.almodon.com/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "LC": {
+   "name": "St. Lucia",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "St Lucia Times",
+     "domain": "stluciatimes.com",
+     "feed": "https://stluciatimes.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "LK": {
+   "name": "Sri Lanka",
+   "language": "si",
+   "publishers": [
+    {
+     "name": "BBC Sinhala",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/sinhala/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/sinhala",
+     "status": "approved"
+    }
+   ]
+  },
+  "LR": {
+   "name": "Liberia",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Front Page Africa",
+     "domain": "frontpageafricaonline.com",
+     "feed": "https://frontpageafricaonline.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "LS": {
+   "name": "Lesotho",
+   "language": "st",
+   "publishers": [
+    {
+     "name": "Public Eye",
+     "domain": "publiceyenews.com",
+     "feed": "https://publiceyenews.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "LT": {
+   "name": "Lithuania",
+   "language": "lt",
+   "publishers": [
+    {
+     "name": "LRT",
+     "domain": "lrt.lt",
+     "feed": "https://www.lrt.lt/?rss",
+     "feedDirectory": "https://www.lrt.lt/",
+     "status": "approved"
+    }
+   ]
+  },
+  "LU": {
+   "name": "Luxembourg",
+   "language": "de",
+   "publishers": [
+    {
+     "name": "Luxemburger Wort",
+     "domain": "wort.lu",
+     "feed": "https://www.wort.lu/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "LV": {
+   "name": "Latvia",
+   "language": "lv",
+   "publishers": [
+    {
+     "name": "LSM",
+     "domain": "lsm.lv",
+     "feed": "https://www.lsm.lv/rss/",
+     "feedDirectory": "https://www.lsm.lv/",
+     "status": "approved"
+    }
+   ]
+  },
+  "LY": {
+   "name": "Libya",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "Libya Herald",
+     "domain": "libyaherald.com",
+     "feed": "https://www.libyaherald.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "MA": {
+   "name": "Morocco",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "Hespress",
+     "domain": "hespress.com",
+     "feed": "https://www.hespress.com/feed",
+     "discoveredFrom": "https://www.hespress.com/",
+     "status": "approved"
+    }
+   ]
+  },
+  "MC": {
+   "name": "Monaco",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "Monaco Tribune",
+     "domain": "monaco-tribune.com",
+     "feed": "https://www.monaco-tribune.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "MD": {
+   "name": "Moldova",
+   "language": "ro",
+   "publishers": [
+    {
+     "name": "Moldova 1",
+     "domain": "moldova1.md",
+     "feed": "https://moldova1.md/rss",
+     "feedDirectory": "https://moldova1.md/",
+     "status": "approved"
+    }
+   ]
+  },
+  "ME": {
+   "name": "Montenegro",
+   "language": "sr",
+   "publishers": [
+    {
+     "name": "Vijesti",
+     "domain": "vijesti.me",
+     "feed": "https://www.vijesti.me/rss",
+     "feedDirectory": "https://www.vijesti.me/",
+     "status": "approved"
+    }
+   ]
+  },
+  "MF": {
+   "name": "St. Martin (French part)",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "Faxinfo",
+     "domain": "faxinfo.fr",
+     "feed": "https://www.faxinfo.fr/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "MG": {
+   "name": "Madagascar",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "RFI",
+     "domain": "rfi.fr",
+     "feed": "https://www.rfi.fr/fr/rss",
+     "discoveredFrom": "https://www.rfi.fr/fr/",
+     "status": "approved"
+    }
+   ]
+  },
+  "MH": {
+   "name": "Marshall Islands",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Marshall Islands Journal",
+     "domain": "marshallislandsjournal.com",
+     "feed": "https://marshallislandsjournal.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "MK": {
+   "name": "North Macedonia",
+   "language": "mk",
+   "publishers": [
+    {
+     "name": "Sloboden Pečat",
+     "domain": "slobodenpecat.mk",
+     "feed": "https://www.slobodenpecat.mk/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "ML": {
+   "name": "Mali",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "RFI",
+     "domain": "rfi.fr",
+     "feed": "https://www.rfi.fr/fr/rss",
+     "discoveredFrom": "https://www.rfi.fr/fr/",
+     "status": "approved"
+    }
+   ]
+  },
+  "MM": {
+   "name": "Myanmar",
+   "language": "my",
+   "publishers": [
+    {
+     "name": "BBC Burmese",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/burmese/rss.xml",
+     "feedDirectory": "https://www.bbc.com/burmese",
+     "status": "approved"
+    }
+   ]
+  },
+  "MN": {
+   "name": "Mongolia",
+   "language": "mn",
+   "publishers": [
+    {
+     "name": "Ikon.mn",
+     "domain": "ikon.mn",
+     "feed": "https://ikon.mn/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "MO": {
+   "name": "Macao SAR, China",
+   "language": "pt",
+   "publishers": [
+    {
+     "name": "Macau Daily Times",
+     "domain": "macaudailytimes.com.mo",
+     "feed": "https://macaudailytimes.com.mo/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "MR": {
+   "name": "Mauritania",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "Sahara Media",
+     "domain": "saharamedias.net",
+     "feed": "https://saharamedias.net/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "MT": {
+   "name": "Malta",
+   "language": "mt",
+   "publishers": [
+    {
+     "name": "Times of Malta",
+     "domain": "timesofmalta.com",
+     "feed": "https://timesofmalta.com/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "MU": {
+   "name": "Mauritius",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "Le Mauricien",
+     "domain": "lemauricien.com",
+     "feed": "https://www.lemauricien.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "MW": {
+   "name": "Malawi",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Nyasa Times",
+     "domain": "nyasatimes.com",
+     "feed": "https://www.nyasatimes.com/feed/",
+     "discoveredFrom": "https://www.nyasatimes.com/",
+     "status": "approved"
+    }
+   ]
+  },
+  "MX": {
+   "name": "Mexico",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "Excélsior",
+     "domain": "excelsior.com.mx",
+     "feed": "https://www.excelsior.com.mx/rss",
+     "feedDirectory": "https://www.excelsior.com.mx/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "MY": {
+   "name": "Malaysia",
+   "language": "ms",
+   "publishers": [
+    {
+     "name": "Free Malaysia Today",
+     "domain": "freemalaysiatoday.com",
+     "feed": "https://www.freemalaysiatoday.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "MZ": {
+   "name": "Mozambique",
+   "language": "pt",
+   "publishers": [
+    {
+     "name": "BBC Portuguese",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/portuguese",
+     "status": "approved"
+    }
+   ]
+  },
+  "NA": {
+   "name": "Namibia",
+   "language": "af",
+   "publishers": [
+    {
+     "name": "New Era",
+     "domain": "neweralive.na",
+     "feed": "https://neweralive.na/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "NC": {
+   "name": "New Caledonia",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "DNC",
+     "domain": "dnc.nc",
+     "feed": "https://www.dnc.nc/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "NE": {
+   "name": "Niger",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "RFI",
+     "domain": "rfi.fr",
+     "feed": "https://www.rfi.fr/fr/rss",
+     "discoveredFrom": "https://www.rfi.fr/fr/",
+     "status": "approved"
+    }
+   ]
+  },
+  "NG": {
+   "name": "Nigeria",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Channels Television",
+     "domain": "channelstv.com",
+     "feed": "https://www.channelstv.com/feed/",
+     "feedDirectory": "https://www.channelstv.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "NI": {
+   "name": "Nicaragua",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "Nicaragua Investiga",
+     "domain": "nicaraguainvestiga.com",
+     "feed": "https://nicaraguainvestiga.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "NL": {
+   "name": "Netherlands",
+   "language": "nl",
+   "publishers": [
+    {
+     "name": "NOS",
+     "domain": "nos.nl",
+     "feed": "https://feeds.nos.nl/nosnieuwsalgemeen",
+     "feedDirectory": "https://nos.nl/nieuws",
+     "status": "approved"
+    }
+   ]
+  },
+  "NO": {
+   "name": "Norway",
+   "language": "nb",
+   "publishers": [
+    {
+     "name": "NRK",
+     "domain": "nrk.no",
+     "feed": "https://www.nrk.no/toppsaker.rss",
+     "feedDirectory": "https://www.nrk.no/",
+     "status": "approved"
+    }
+   ]
+  },
+  "NP": {
+   "name": "Nepal",
+   "language": "ne",
+   "publishers": [
+    {
+     "name": "BBC Nepali",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/nepali/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/nepali",
+     "status": "approved"
+    }
+   ]
+  },
+  "NZ": {
+   "name": "New Zealand",
+   "language": "mi",
+   "publishers": [
+    {
+     "name": "RNZ National",
+     "domain": "rnz.co.nz",
+     "feed": "https://www.rnz.co.nz/rss/national.xml",
+     "status": "approved"
+    }
+   ]
+  },
+  "PA": {
+   "name": "Panama",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "TVN",
+     "domain": "tvn-2.com",
+     "feed": "https://www.tvn-2.com/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "PE": {
+   "name": "Peru",
+   "language": "ay",
+   "publishers": [
+    {
+     "name": "RPP",
+     "domain": "rpp.pe",
+     "feed": "https://rpp.pe/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "PG": {
+   "name": "Papua New Guinea",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Post-Courier",
+     "domain": "postcourier.com.pg",
+     "feed": "https://www.postcourier.com.pg/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "PH": {
+   "name": "Philippines",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Philippine Daily Inquirer",
+     "domain": "inquirer.net",
+     "feed": "https://newsinfo.inquirer.net/feed",
+     "feedDirectory": "https://newsinfo.inquirer.net/feed",
+     "status": "approved"
+    }
+   ]
+  },
+  "PK": {
+   "name": "Pakistan",
+   "language": "ur",
+   "publishers": [
+    {
+     "name": "BBC Urdu",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/urdu/rss.xml",
+     "feedDirectory": "https://www.bbc.com/urdu",
+     "status": "approved"
+    }
+   ]
+  },
+  "PL": {
+   "name": "Poland",
+   "language": "pl",
+   "publishers": [
+    {
+     "name": "RMF24",
+     "domain": "rmf24.pl",
+     "feed": "https://www.rmf24.pl/feed",
+     "feedDirectory": "https://www.rmf24.pl/",
+     "status": "approved"
+    }
+   ]
+  },
+  "PR": {
+   "name": "Puerto Rico (US)",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "NotiCel",
+     "domain": "noticel.com",
+     "feed": "https://www.noticel.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "PS": {
+   "name": "West Bank and Gaza",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "Al-Quds",
+     "domain": "alquds.com",
+     "feed": "https://www.alquds.com/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "PT": {
+   "name": "Portugal",
+   "language": "pt",
+   "publishers": [
+    {
+     "name": "BBC Portuguese",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/portuguese",
+     "status": "approved"
+    }
+   ]
+  },
+  "PW": {
+   "name": "Palau",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Island Times",
+     "domain": "islandtimes.org",
+     "feed": "https://islandtimes.org/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "PY": {
+   "name": "Paraguay",
+   "language": "gn",
+   "publishers": [
+    {
+     "name": "Hoy",
+     "domain": "hoy.com.py",
+     "feed": "https://www.hoy.com.py/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "QA": {
+   "name": "Qatar",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+     "status": "approved"
+    }
+   ]
+  },
+  "RO": {
+   "name": "Romania",
+   "language": "ro",
+   "publishers": [
+    {
+     "name": "Digi24",
+     "domain": "digi24.ro",
+     "feed": "https://www.digi24.ro/rss",
+     "discoveredFrom": "https://www.digi24.ro/",
+     "status": "approved"
+    }
+   ]
+  },
+  "RS": {
+   "name": "Serbia",
+   "language": "sr",
+   "publishers": [
+    {
+     "name": "Radio Television of Serbia",
+     "domain": "rts.rs",
+     "feed": "https://www.rts.rs/page/stories/sr/rss/1301/vesti.html",
+     "feedDirectory": "https://www.rts.rs/",
+     "status": "approved"
+    }
+   ]
+  },
+  "RU": {
+   "name": "Russian Federation",
+   "language": "ru",
+   "publishers": [
+    {
+     "name": "BBC Russian",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/russian/rss.xml",
+     "feedDirectory": "https://www.bbc.com/russian",
+     "status": "approved"
+    }
+   ]
+  },
+  "RW": {
+   "name": "Rwanda",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "RFI",
+     "domain": "rfi.fr",
+     "feed": "https://www.rfi.fr/fr/rss",
+     "discoveredFrom": "https://www.rfi.fr/fr/",
+     "status": "approved"
+    }
+   ]
+  },
+  "SA": {
+   "name": "Saudi Arabia",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "BBC Arabic",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/arabic",
+     "status": "approved"
+    }
+   ]
+  },
+  "SB": {
+   "name": "Solomon Islands",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "SIBC",
+     "domain": "sibconline.com.sb",
+     "feed": "https://sibconline.com.sb/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "SD": {
+   "name": "Sudan",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "BBC Arabic",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/arabic",
+     "status": "approved"
+    }
+   ]
+  },
+  "SE": {
+   "name": "Sweden",
+   "language": "sv",
+   "publishers": [
+    {
+     "name": "SVT",
+     "domain": "svt.se",
+     "feed": "https://www.svt.se/nyheter/rss.xml",
+     "feedDirectory": "https://www.svt.se/nyheter",
+     "status": "approved"
+    }
+   ]
+  },
+  "SG": {
+   "name": "Singapore",
+   "language": "ms",
+   "publishers": [
+    {
+     "name": "CNA",
+     "domain": "channelnewsasia.com",
+     "feed": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
+     "status": "approved"
+    }
+   ]
+  },
+  "SI": {
+   "name": "Slovenia",
+   "language": "sl",
+   "publishers": [
+    {
+     "name": "Delo",
+     "domain": "delo.si",
+     "feed": "https://www.delo.si/rss/",
+     "status": "approved"
+    }
+   ]
+  },
+  "SK": {
+   "name": "Slovak Republic",
+   "language": "sk",
+   "publishers": [
+    {
+     "name": "Denník N",
+     "domain": "dennikn.sk",
+     "feed": "https://dennikn.sk/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "SL": {
+   "name": "Sierra Leone",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Sierra Leone Telegraph",
+     "domain": "thesierraleonetelegraph.com",
+     "feed": "https://www.thesierraleonetelegraph.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "SM": {
+   "name": "San Marino",
+   "language": "it",
+   "publishers": [
+    {
+     "name": "Libertas",
+     "domain": "libertas.sm",
+     "feed": "https://www.libertas.sm/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "SN": {
+   "name": "Senegal",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "RFI",
+     "domain": "rfi.fr",
+     "feed": "https://www.rfi.fr/fr/rss",
+     "discoveredFrom": "https://www.rfi.fr/fr/",
+     "status": "approved"
+    }
+   ]
+  },
+  "SO": {
+   "name": "Somalia, Fed. Rep.",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "BBC Arabic",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/arabic",
+     "status": "approved"
+    }
+   ]
+  },
+  "SR": {
+   "name": "Suriname",
+   "language": "nl",
+   "publishers": [
+    {
+     "name": "Suriname Herald",
+     "domain": "srherald.com",
+     "feed": "https://www.srherald.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "SS": {
+   "name": "South Sudan",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Sudans Post",
+     "domain": "sudanspost.com",
+     "feed": "https://www.sudanspost.com/feed/",
+     "discoveredFrom": "https://www.sudanspost.com/",
+     "status": "approved"
+    }
+   ]
+  },
+  "ST": {
+   "name": "Sao Tome and Principe",
+   "language": "pt",
+   "publishers": [
+    {
+     "name": "Téla Nón",
+     "domain": "telanon.info",
+     "feed": "https://www.telanon.info/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "SV": {
+   "name": "El Salvador",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "El Diario de Hoy",
+     "domain": "elsalvador.com",
+     "feed": "https://www.elsalvador.com/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "SX": {
+   "name": "Sint Maarten (Dutch part)",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "St Maarten News",
+     "domain": "stmaartennews.com",
+     "feed": "https://stmaartennews.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "SY": {
+   "name": "Syrian Arab Republic",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "BBC Arabic",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/arabic",
+     "status": "approved"
+    }
+   ]
+  },
+  "SZ": {
+   "name": "Eswatini",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Times of Eswatini",
+     "domain": "times.co.sz",
+     "feed": "https://www.times.co.sz/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "TC": {
+   "name": "Turks and Caicos Islands",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Magnetic Media",
+     "domain": "magneticmediatv.com",
+     "feed": "https://magneticmediatv.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "TD": {
+   "name": "Chad",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "BBC Arabic",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/arabic",
+     "status": "approved"
+    }
+   ]
+  },
+  "TG": {
+   "name": "Togo",
+   "language": "fr",
+   "publishers": [
+    {
+     "name": "Icilome",
+     "domain": "icilome.com",
+     "feed": "https://icilome.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "TH": {
+   "name": "Thailand",
+   "language": "th",
+   "publishers": [
+    {
+     "name": "BBC Thai",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/thai/rss.xml",
+     "feedDirectory": "https://www.bbc.com/thai",
+     "status": "approved"
+    }
+   ]
+  },
+  "TJ": {
+   "name": "Tajikistan",
+   "language": "ru",
+   "publishers": [
+    {
+     "name": "Khovar",
+     "domain": "khovar.tj",
+     "feed": "https://khovar.tj/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "TL": {
+   "name": "Timor-Leste",
+   "language": "pt",
+   "publishers": [
+    {
+     "name": "Tatoli",
+     "domain": "tatoli.tl",
+     "feed": "https://tatoli.tl/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "TM": {
+   "name": "Turkmenistan",
+   "language": "ru",
+   "publishers": [
+    {
+     "name": "Turkmen News",
+     "domain": "turkmen.news",
+     "feed": "https://turkmen.news/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "TN": {
+   "name": "Tunisia",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "BBC Arabic",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/arabic",
+     "status": "approved"
+    }
+   ]
+  },
+  "TR": {
+   "name": "Turkiye",
+   "language": "tr",
+   "publishers": [
+    {
+     "name": "TRT Haber",
+     "domain": "trthaber.com",
+     "feed": "https://www.trthaber.com/sondakika.rss",
+     "feedDirectory": "https://www.trthaber.com/rss/",
+     "status": "approved"
+    }
+   ]
+  },
+  "TT": {
+   "name": "Trinidad and Tobago",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "CNC3",
+     "domain": "cnc3.co.tt",
+     "feed": "https://www.cnc3.co.tt/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "TZ": {
+   "name": "Tanzania",
+   "language": "sw",
+   "publishers": [
+    {
+     "name": "BBC News Swahili",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/swahili/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/swahili",
+     "status": "approved"
+    }
+   ]
+  },
+  "UA": {
+   "name": "Ukraine",
+   "language": "uk",
+   "publishers": [
+    {
+     "name": "Ukrainska Pravda",
+     "domain": "pravda.com.ua",
+     "feed": "https://www.pravda.com.ua/rss/",
+     "feedDirectory": "https://www.pravda.com.ua/",
+     "status": "approved"
+    }
+   ]
+  },
+  "UG": {
+   "name": "Uganda",
+   "language": "sw",
+   "publishers": [
+    {
+     "name": "BBC News Swahili",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/swahili/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/swahili",
+     "status": "approved"
+    }
+   ]
+  },
+  "US": {
+   "name": "United States",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "NPR",
+     "domain": "npr.org",
+     "feed": "https://feeds.npr.org/1001/rss.xml",
+     "feedDirectory": "https://www.npr.org/rss/",
+     "status": "approved"
+    }
+   ]
+  },
+  "UY": {
+   "name": "Uruguay",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "Radio 36",
+     "domain": "radio36.com.uy",
+     "feed": "https://www.radio36.com.uy/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "UZ": {
+   "name": "Uzbekistan",
+   "language": "ru",
+   "publishers": [
+    {
+     "name": "BBC Russian",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/russian/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/russian",
+     "status": "approved"
+    }
+   ]
+  },
+  "VC": {
+   "name": "St. Vincent and the Grenadines",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Searchlight",
+     "domain": "searchlight.vc",
+     "feed": "https://searchlight.vc/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "VE": {
+   "name": "Venezuela, RB",
+   "language": "es",
+   "publishers": [
+    {
+     "name": "BBC Mundo",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/mundo/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/mundo",
+     "status": "approved"
+    }
+   ]
+  },
+  "VG": {
+   "name": "British Virgin Islands",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "BVI News",
+     "domain": "bvinews.com",
+     "feed": "https://bvinews.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "VN": {
+   "name": "Viet Nam",
+   "language": "vi",
+   "publishers": [
+    {
+     "name": "VnExpress",
+     "domain": "vnexpress.net",
+     "feed": "https://vnexpress.net/rss/tin-moi-nhat.rss",
+     "feedDirectory": "https://vnexpress.net/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "VU": {
+   "name": "Vanuatu",
+   "language": "bi",
+   "publishers": [
+    {
+     "name": "VBTC",
+     "domain": "vbtc.vu",
+     "feed": "https://www.vbtc.vu/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "XK": {
+   "name": "Kosovo",
+   "language": "sq",
+   "publishers": [
+    {
+     "name": "Kallxo",
+     "domain": "kallxo.com",
+     "feed": "https://kallxo.com/feed/",
+     "status": "approved"
+    }
+   ]
+  },
+  "YE": {
+   "name": "Yemen, Rep.",
+   "language": "ar",
+   "publishers": [
+    {
+     "name": "BBC Arabic",
+     "domain": "bbc.com",
+     "feed": "https://feeds.bbci.co.uk/arabic/rss.xml",
+     "discoveredFrom": "https://www.bbc.com/arabic",
+     "status": "approved"
+    }
+   ]
+  },
+  "ZA": {
+   "name": "South Africa",
+   "language": "af",
+   "publishers": [
+    {
+     "name": "IOL",
+     "domain": "iol.co.za",
+     "feed": "https://www.iol.co.za/rss",
+     "status": "approved"
+    }
+   ]
+  },
+  "ZM": {
+   "name": "Zambia",
+   "language": "en",
+   "publishers": [
+    {
+     "name": "Lusaka Times",
+     "domain": "lusakatimes.com",
+     "feed": "https://www.lusakatimes.com/feed/",
+     "discoveredFrom": "https://www.lusakatimes.com/",
+     "status": "approved"
+    }
+   ]
+  },
+  "ZW": {
+   "name": "Zimbabwe",
+   "language": "st",
+   "publishers": [
+    {
+     "name": "NewsDay",
+     "domain": "newsday.co.zw",
+     "feed": "https://www.newsday.co.zw/feed/",
+     "status": "approved"
+    }
+   ]
   }
+ }
 }
