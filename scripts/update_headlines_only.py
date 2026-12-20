@@ -79,8 +79,14 @@ def direct_feed_candidate(row):
         if not feed_url or not domain:
             continue
         request = urllib.request.Request(feed_url, headers=HEADERS)
-        with urllib.request.urlopen(request, timeout=FEED_TIMEOUT) as response:
-            root = ET.fromstring(response.read())
+        try:
+            with urllib.request.urlopen(request, timeout=FEED_TIMEOUT) as response:
+                root = ET.fromstring(response.read())
+        except (OSError, ET.ParseError, ValueError) as error:
+            # One publisher can return malformed XML, HTML, or a network error.
+            # Skip that feed and continue with the other approved publishers.
+            print(f"Skipping unavailable or invalid feed for {domain}: {error}", flush=True)
+            continue
         items = root.findall(".//item") + root.findall(".//{*}item")
         seen = set()
         for item in items:
