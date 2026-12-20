@@ -73,6 +73,7 @@ def direct_feed_candidate(row):
     config = registry.get("countries", {}).get(str(row.get("iso2") or "").upper())
     if not config:
         return None, False
+    feed_errors = []
     for source in config.get("publishers", []):
         feed_url = str(source.get("feed") or "").strip()
         domain = str(source.get("domain") or "").strip().lower().removeprefix("www.")
@@ -85,6 +86,8 @@ def direct_feed_candidate(row):
         except (OSError, ET.ParseError, ValueError) as error:
             # One publisher can return malformed XML, HTML, or a network error.
             # Skip that feed and continue with the other approved publishers.
+            message = f"{domain}: {error}"
+            feed_errors.append(message)
             print(f"Skipping unavailable or invalid feed for {domain}: {error}", flush=True)
             continue
         items = root.findall(".//item") + root.findall(".//{*}item")
@@ -105,6 +108,8 @@ def direct_feed_candidate(row):
             if not timestamp:
                 continue
             return {"headline": title, "headlineUrl": url, "headlinePublishedAt": timestamp, "headlineSource": host}, True
+    if feed_errors:
+        raise RuntimeError("approved feed request(s) failed: " + "; ".join(feed_errors))
     return None, True
 
 
